@@ -3,6 +3,9 @@
 
 //! A library for training reinforcement learning agents.
 
+/// Reinforcement-learning algorithms (PPO, A2C, SAC) built on top of the policy
+/// abstraction.
+pub mod algorithm;
 /// Module for implementing an environment.
 pub mod environment;
 /// Module for implementing a policy.
@@ -10,6 +13,7 @@ pub mod policy;
 /// Transition buffer.
 pub mod transition_buffer;
 
+pub use algorithm::*;
 pub use environment::*;
 pub use policy::*;
 pub use transition_buffer::*;

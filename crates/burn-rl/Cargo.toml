@@ -25,6 +25,7 @@ log = { workspace = true }
 rand.workspace = true
 
 [dev-dependencies]
+burn-autodiff = { workspace = true }
 burn-flex = { workspace = true, features = ["default"] }
 
 [lints]

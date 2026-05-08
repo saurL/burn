@@ -1,0 +1,32 @@
+[package]
+name = "ppo-agent"
+edition.workspace = true
+license.workspace = true
+readme.workspace = true
+version.workspace = true
+
+[features]
+default = ["burn/tui"]
+flex = ["burn/flex"]
+tch-cpu = ["burn/tch"]
+tch-gpu = ["burn/tch"]
+remote = ["burn/remote"]
+wgpu = ["burn/wgpu", "burn/default"]
+metal = ["burn/metal", "burn/default"]
+cuda = ["burn/cuda"]
+vulkan = ["burn/vulkan", "burn/default"]
+rocm = ["burn/rocm", "burn/default"]
+
+[dependencies]
+burn = { workspace = true, features = [
+    "train",
+    "metrics",
+    "std",
+    "rl",
+    "flex",
+] }
+rand.workspace = true
+derive-new = { workspace = true }
+
+[lints]
+workspace = true

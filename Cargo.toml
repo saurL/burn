@@ -236,3 +236,6 @@ cubek = { version = "0.2.0", default-features = false }
 
 [profile.dev]
 debug = 1 # Speed up compilation time and not necessary.
+
+[patch.crates-io]
+cubecl-hip-sys = { path = "C:\\Programation\\cubecl-hip-sys\\crates\\cubecl-hip-sys" }
